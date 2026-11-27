@@ -166,6 +166,10 @@
     .slot-time { font-weight: 600; font-variant-numeric: tabular-nums; color: var(--sea-2); }
     .slot h3 { font-size: var(--step-0); font-family: var(--font-body); font-weight: 600; letter-spacing: 0; margin-bottom: .1rem; }
     .slot p { margin: 0; color: var(--ink-soft); font-size: var(--step--1); }
+    .slot-list { display: grid; gap: .6rem; margin-top: .3rem; }
+    .slot-list li { position: relative; padding-left: 1.1rem; color: var(--ink-soft); font-size: var(--step--1); }
+    .slot-list li::before { content: ""; position: absolute; left: 0; top: .55em; width: .4rem; height: .4rem; border-radius: 50%; background: var(--cloudberry); }
+    .slot-list strong { color: var(--ink); font-weight: 600; }
     .slot.milestone { background: var(--paper-2); padding-inline: 1rem; margin-inline: -1rem; border-radius: var(--radius); border-top-color: transparent; }
     .slot.feature { background: var(--sea); color: #fff; padding: 1.4rem 1.2rem; margin-inline: -1.2rem; border-radius: var(--radius); border-top-color: transparent; }
     .slot.feature .slot-time { color: var(--cloudberry); }
@@ -353,31 +357,66 @@
           </div>
           <div class="slot">
             <div class="slot-time">09:00–09:10</div>
-            <div><h3>Velkommen</h3></div>
+            <div><h3>Velkommen til Norges første SkyGeo-konferanse</h3><p>Torleiv Lohne, Miljødirektoratet, og komiteen</p></div>
           </div>
           <div class="slot feature">
             <div class="slot-time">09:10–09:40</div>
-            <div><h3>Keynote</h3></div>
+            <div><h3>Keynote: What's all the fuss about cloud native geo, and how can it work for Nordic countries?</h3><p><a href="https://9eo.org/#about" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">Chris Holmes</a>, VP of Product &amp; Strategy at Planet. Industry Fellow at Taylor Geospatial. Technical Fellow at Radiant Earth.</p></div>
           </div>
           <div class="slot">
-            <div class="slot-time">09:40–12:00</div>
-            <div><h3>Foredrag, demoer og kurs</h3></div>
+            <div class="slot-time">09:40–09:55</div>
+            <div><h3>Hvilken rolle får CNG i den nye nasjonale infrastrukturen og for geodatasamarbeidet i Norge?</h3><p>TBA</p></div>
+          </div>
+          <div class="slot">
+            <div class="slot-time">09:55–10:10</div>
+            <div><h3>Verktøykassen for Cloud Native Geo</h3><p>Håvard Vidme, Kartverket</p></div>
+          </div>
+          <div class="slot break">
+            <div class="slot-time">10:10–10:30</div>
+            <div><h3>Pause</h3></div>
+          </div>
+          <div class="slot">
+            <div class="slot-time">10:30–10:45</div>
+            <div><h3>KI-vennlig geodata og metadata</h3><p>Alexander S. Nossum, Norkart og SkyGeo</p></div>
+          </div>
+          <div class="slot">
+            <div class="slot-time">10:45–12:00</div>
+            <div><h3>Showcaser</h3><ul class="slot-list">
+                <li><strong>Kystteateret: milliarder av punkter raskt tilgjengelig for sluttbrukere</strong><br>Stefan Ekehaug, Kystverket</li>
+                <li><strong>Hvordan vi etablerer ny infrastruktur med CNG på norske datasenter i Norkart</strong><br>Roman Slobodchikov, Norkart AS</li>
+                <li><strong>TBA</strong></li>
+                <li><strong>TBA</strong></li>
+                <li><strong>TBA</strong></li>
+                <li><strong>TBA</strong></li>
+              </ul></div>
           </div>
           <div class="slot break">
             <div class="slot-time">12:00–13:00</div>
             <div><h3>Lunsj</h3></div>
           </div>
           <div class="slot">
-            <div class="slot-time">13:00–14:15</div>
-            <div><h3>Foredrag, demoer og kurs</h3></div>
+            <div class="slot-time">13:00–13:10</div>
+            <div><h3>Blameful pre-mortem av Norges geografiske infrastruktur</h3><p>Anne Zanussi, Kartverket, og Alexander S. Nossum, Norkart og SkyGeo</p></div>
+          </div>
+          <div class="slot">
+            <div class="slot-time">13:10–13:30</div>
+            <div><h3>Kystverkets erfaringer med adopsjon av CNG</h3><p>Frode Skjævestad, Kystverket. Gevinster for datatilbyder og databruker, og hvorfor det er viktig for fremtidig infrastruktur.</p></div>
+          </div>
+          <div class="slot">
+            <div class="slot-time">13:30–13:50</div>
+            <div><h3>Hvordan skal GeoNorge 5.0 bruke CNG-data?</h3><p>TBA</p></div>
+          </div>
+          <div class="slot">
+            <div class="slot-time">13:50–14:15</div>
+            <div><h3>Hands-on-tutorials, showcaser og demoer</h3><p>TBA</p></div>
           </div>
           <div class="slot roundtable">
-            <div class="slot-time">14:15–15:30</div>
-            <div><h3>Rundbordsdiskusjoner</h3><p>Velg blant sju temaer i to runder, med oppsummering fra bordene.</p></div>
+            <div class="slot-time">14:15–15:40</div>
+            <div><h3>Rundbordsdiskusjoner</h3><p>Intro til format og regler, to runder med valgfritt tema, og oppsummering fra bordene.</p></div>
           </div>
           <div class="slot feature">
-            <div class="slot-time">15:30–16:00</div>
-            <div><h3>Keynote</h3></div>
+            <div class="slot-time">15:40–16:00</div>
+            <div><h3>Veien videre og takk for i dag</h3></div>
           </div>
           <div class="slot milestone">
             <div class="slot-time">16:00–</div>
